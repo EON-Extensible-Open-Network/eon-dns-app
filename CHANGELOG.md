@@ -5,6 +5,16 @@ SPDX-FileCopyrightText: 2026 EON contributors
 
 # Changelog
 
+## v0.0.4 — 1 December 2026
+
+**Windows: the publisher is named.** The executable's version information says
+`EON contributors` (it said `eon`), with the licence as its copyright: the metadata
+SmartScreen and Defender read, and the metadata SignPath Foundation's signing will enforce.
+The release workflow can now sign the Windows file through SignPath Foundation; it stays
+off, and the file unsigned, until the application is accepted (eon-docs
+`docs/signpath.md`). The release notes say what Windows shows for an unsigned file and how
+to check one.
+
 ## v0.0.3 — 21 November 2026
 
 Tested on the owner's computer: with WARP on, Roblox, which is blocked by name in Turkey,

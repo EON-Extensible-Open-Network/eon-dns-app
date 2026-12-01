@@ -16,5 +16,4 @@ It is free and open source, with no account and no telemetry.
 asks once to set up the EON DNS service, which keeps protection on in the background and
 puts your DNS settings back when it stops. After that, the switch asks nothing.
 
-**Not signed:** EON has no signing keys yet (plan madde 30 and 34). Check the files against
-`SHA256SUMS.txt`. On Windows, Smart App Control (if it is on) refuses unsigned downloads.
+**Not signed yet:** Windows code signing is being arranged through SignPath Foundation. Until then Windows may warn: SmartScreen's "Windows protected your PC" (*More info* → *Run anyway*), or Defender flagging the file by a machine-learning guess such as `Wacatac!ml`. Check the file against `SHA256SUMS.txt` first. Smart App Control, if it is on, refuses unsigned downloads outright.
