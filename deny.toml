@@ -18,11 +18,20 @@ yanked = "deny"
 # (and notify-rust, behind tauri-plugin-notification, to post notifications)
 # (cargo tree -i zvariant --target x86_64-unknown-linux-gnu). Windows and macOS
 # builds do not contain them. Remove these when the plugins move to zbus 6.
+#
+# RUSTSEC-2026-0620 -- curve25519-dalek: wrong results from scalar multiplication
+# on its AVX-512 backend. Fixed in 5.1.0; there is no fixed 4.x. Checked, two ways
+# unreachable here: in 4.0.0-4.1.3 that backend exists only in builds made with a
+# nightly compiler, and this repository builds on stable (rust-toolchain.toml);
+# and the only user is x25519-dalek (the WireGuard handshake), whose x-only
+# multiplication the advisory names as unaffected (cargo tree -i curve25519-dalek).
+# Remove when x25519-dalek moves to curve25519-dalek 5.1.
 ignore = [
     "RUSTSEC-2024-0370",
     "RUSTSEC-2026-0370",
     "RUSTSEC-2026-0371",
     "RUSTSEC-2026-0372",
+    "RUSTSEC-2026-0620",
 ]
 
 [licenses]
